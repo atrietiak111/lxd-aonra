@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Peak Day Pocket Coach: designer's notes | Amy Trietiak</title>
+  <meta name="description" content="Designer's notes for the Peak Day Pocket Coach, a phone job aid that carries three leadership habits from the Gates Open lab onto the floor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&family=Newsreader:ital,opsz@1,6..72&family=Fraunces:wght@800&family=Nunito+Sans:wght@400;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">Amy Trietiak</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="research.html">Research</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="wrap">
+        <span class="eyebrow">Part of the <a href="gates-open.html">Gates Open</a> sample program</span>
+        <h1>Peak Day Pocket Coach</h1>
+        <p class="lede">A phone-sized field guide that carries three leadership habits from the Gates Open lab onto the floor on a peak day.</p>
+        <dl class="facts">
+          <div><dt>Format</dt><dd>A single web page for one-handed use on a phone. No app, no login, no install.</dd></div>
+          <div><dt>Audience</dt><dd>Operations managers on duty at a theme park and resort, in their first two years of leading team leads</dd></div>
+          <div><dt>Part of</dt><dd>Gates Open: lab deck, Peak Day simulation, Pocket Coach, sponsor brief</dd></div>
+          <div><dt>Status</dt><dd>Original portfolio sample, fictional program</dd></div>
+        </dl>
+        <div class="downloads"><a href="pocket-coach.html">Open the Pocket Coach</a></div>
+      </div>
+    </section>
+
+    <div class="wrap case-body">
+      <section class="case-section">
+        <div>
+          <h2>The problem it solves</h2>
+          <p>A half-day lab can change what leaders know. It rarely changes what they do at 10:40 AM when the headline ride goes down. The Pocket Coach is the piece of the program that shows up at that moment, in the two minutes a manager has between radio calls.</p>
+          <div class="phones">
+            <figure><img src="coach-pick.jpg" alt="8:55 AM screen: pick one habit for today, with Communicate early selected." width="370" height="750"><figcaption>8:55 AM: pick one habit</figcaption></figure>
+            <figure><img src="coach-habit.jpg" alt="10:40 AM screen for Communicate early: when to use it and three moves." width="370" height="750"><figcaption>10:40 AM: the words for the moment</figcaption></figure>
+            <figure><img src="coach-checkin.jpg" alt="6:00 PM screen: five minutes with your peer partner, with three questions." width="370" height="750"><figcaption>6:00 PM: the peer check-in</figcaption></figure>
+          </div>
+        </div>
+        <aside><p class="note">Designed for the two minutes between radio calls, not for a quiet desk.</p></aside>
+      </section>
+
+      <section class="case-section">
+        <div>
+          <h2>Design decisions</h2>
+          <ul class="plain-list">
+            <li><strong>It lives on the phone they already carry.</strong> An earlier version was a set of printed cards. A manager on a peak day has a radio in one hand and a phone in a pocket, and paper does not survive the heat or the pace. Moving to the phone also let the text get larger and the tracker fill itself in.</li>
+            <li><strong>The day is the navigation.</strong> The screens are labeled with times, not topics: 8:55 AM, 10:40 AM, 12:15 PM, 3:30 PM, 6:00 PM. These are the same time stamps as the simulation, so each screen brings back a decision the leader already made in the lab.</li>
+            <li><strong>One habit, not three.</strong> The first screen asks the leader to pick a single habit for the shift. A single commitment is small enough to survive a busy day, and it gives the leader something specific to report.</li>
+            <li><strong>Every habit names its cost.</strong> Each habit screen ends with what the habit costs and the trap it replaces. A job aid that promises a free win loses experienced leaders on the first read, and the simulation has already shown them that every choice costs something.</li>
+            <li><strong>Words, not principles.</strong> Each habit has a short script the leader can say out loud. Under pressure people reach for sentences, not frameworks.</li>
+            <li><strong>Accountability sits with a peer.</strong> The 6:00 PM screen is a five-minute check-in with a partner at the same level, built around three questions. Keeping it between peers, and off the manager's agenda, keeps the answers honest.</li>
+            <li><strong>The tracker is a by-product of the check-in.</strong> Saving the day stores the habit and what it cost. After three shifts the leader has an agenda for the two-week group check-in, and the program has a first look at habit use without sending a survey.</li>
+            <li><strong>Built to be read in sunlight, with one thumb.</strong> Body text is 18 pixels, buttons are at least 44 pixels tall, and the colors meet contrast guidelines on the light background. Each habit keeps its color from the deck and the simulation: coral, aqua and gold.</li>
+          </ul>
+        </div>
+        <aside><p class="note">The time stamps are the thread: the same five moments appear in the simulation, the deck, the infographic, and here.</p></aside>
+      </section>
+
+      <section class="case-section">
+        <div>
+          <h2>What I would test in a pilot</h2>
+          <ul class="plain-list">
+            <li>Whether leaders open it during the shift or only before and after it.</li>
+            <li>Whether the scripts sound like the people who use them. On a live project these would come from interviews with the strongest managers.</li>
+            <li>Whether self-reported habit use matches what peer partners and senior managers observe.</li>
+          </ul>
+        </div>
+        <aside></aside>
+      </section>
+
+      <section class="case-section">
+        <div>
+          <h2>Tools</h2>
+          <p>HTML, CSS and JavaScript in a single file. Notes are saved on the learner's own phone, and the page has no server to send them to. The "Share my answers" button opens the phone's own share menu, so the leader chooses the app and the person, and the answers go only where they send them.</p>
+        </div>
+        <aside></aside>
+      </section>
+
+      <p><a href="gates-open.html">Back to the Gates Open program</a> · <a href="index.html#work">All work</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Amy Trietiak</span>
+      <span>Based in Orlando, Florida</span>
+    </div>
+  </footer>
+</body>
+</html>
