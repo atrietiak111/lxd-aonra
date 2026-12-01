@@ -40,26 +40,14 @@
       </div>
     </section>
 
-    <!-- ================= SIMULATION ================= -->
-    <section class="sim-band" aria-labelledby="sim-title">
+    <!-- ================= SIMULATION =================
+         The simulation lives in play.html (edited in Lovable).
+         This page shows it, so there is only one copy to update. -->
+    <section class="sim-band" aria-label="Play Peak Day">
       <div class="wrap">
-        <div class="sim" id="sim">
-          <div class="sim-top">
-            <h2 id="sim-title" class="sim-title">Peak Day</h2>
-            <label class="toggle">
-              <input type="checkbox" id="notes-toggle">
-              <span>Show designer's notes</span>
-            </label>
-          </div>
-
-          <div class="meters" aria-label="How your day is going">
-            <div class="meter"><span class="meter-label">Guest experience</span><span class="meter-track"><span class="meter-fill" id="m-guests"></span></span></div>
-            <div class="meter"><span class="meter-label">Team energy</span><span class="meter-track"><span class="meter-fill" id="m-team"></span></span></div>
-            <div class="meter"><span class="meter-label">Smooth operations</span><span class="meter-track"><span class="meter-fill" id="m-ops"></span></span></div>
-          </div>
-
-          <div id="stage" aria-live="polite"></div>
-        </div>
+        <iframe id="sim-frame" src="play.html" title="Peak Day simulation" loading="lazy"
+          style="display:block; width:100%; height:760px; border:0; border-radius:12px; background:#081C24;"></iframe>
+        <p style="margin-top:.75rem;"><a href="play.html" target="_blank" rel="noopener">Open the simulation in its own window</a></p>
       </div>
     </section>
 
@@ -122,219 +110,22 @@
     </div>
   </footer>
 
-<script>
-{
-  const START = { guests: 60, team: 60, ops: 60 };
-
-  const scenes = [
-    {
-      time: "10:40 AM",
-      title: "The headliner goes down",
-      setup: "Your most popular ride just stopped for an unplanned repair. Maintenance thinks it could be 90 minutes, maybe more. About 400 guests are in the queue, and it's already 90 degrees.",
-      question: "What do you do first?",
-      note: "The first scene tests communication timing. Leaders under pressure often wait for certainty before saying anything. Option B is tempting because it feels optimistic.",
-      options: [
-        { text: "Close the queue now. Send team members down the line with water, an honest update, and tips on nearby rides with short waits.",
-          d: { guests: 15, team: -5, ops: 10 },
-          result: "Guests are disappointed but grateful for the honesty and the water. Your team works hard for 20 minutes, then the line is clear and calm.",
-          coach: "Early, honest communication usually costs a little effort up front and saves a lot of frustration later." },
-        { text: "Keep the queue open and announce a short delay. With luck, it'll be fixed soon.",
-          d: { guests: -15, team: -10, ops: -5 },
-          result: "The repair runs long. After an hour, the queue is hot and angry, and your team absorbs the complaints.",
-          coach: "Hoping for the best feels kind in the moment, but it shifts the cost onto guests and your team." },
-        { text: "Wait for maintenance to give you a firm time before telling guests anything.",
-          d: { guests: -10, team: -5, ops: 0 },
-          result: "Twenty minutes of silence. Guests start guessing, a few post about it online, and your team has nothing to tell them.",
-          coach: "Waiting for certainty is understandable, but people handle bad news better than no news." }
-      ]
-    },
-    {
-      time: "12:15 PM",
-      title: "Two call-outs",
-      setup: "Two team members called out sick, and lunch is your busiest hour. Dana, one of your most experienced leads, offers to skip her break and cover.",
-      question: "How do you fill the gap?",
-      note: "This scene tests protecting team capacity. Saying yes to Dana is the most tempting choice because she volunteered. The cost shows up later in the day.",
-      options: [
-        { text: "Thank Dana and accept. She's experienced, and she offered.",
-          d: { guests: 5, team: -15, ops: 5 },
-          result: "Lunch runs smoothly. By 3 p.m., Dana is exhausted and short with guests, and two newer team members noticed that breaks are optional here.",
-          coach: "When leaders accept skipped breaks, they quietly set a norm. Protecting your best people is part of running the day." },
-        { text: "Keep Dana's break. Pull a cross-trained team member from a quieter area to cover.",
-          d: { guests: 5, team: 10, ops: 5 },
-          result: "It takes a few minutes to rearrange, but the gap is covered and Dana comes back from break sharp for the afternoon rush.",
-          coach: "Solving the problem with the system, not with one person's sacrifice, keeps the whole team going." },
-        { text: "Cover the position yourself so you can lead by example.",
-          d: { guests: 5, team: 5, ops: -15 },
-          result: "Your team appreciates it, but for an hour nobody is watching the whole operation. A small staffing issue in another area goes unnoticed until it isn't small.",
-          coach: "Jumping in feels like leadership, but on a peak day your team needs someone seeing the big picture." }
-      ]
-    },
-    {
-      time: "3:30 PM",
-      title: "An upset guest",
-      setup: "After 45 minutes in line, a parent learns at the ride entrance that their child is too short to ride. They're upset and getting loud. Jordan, a new team member, is getting defensive and repeating the height policy.",
-      question: "You walk over. What do you do?",
-      note: "This scene tests coaching in the moment. The safety rule never bends, so the skill is how the no is delivered and what comes next. Taking over calms the guest but leaves Jordan less confident. The strongest choice serves both people.",
-      options: [
-        { text: "Step in and take over the conversation so Jordan can step back.",
-          d: { guests: 10, team: -10, ops: 0 },
-          result: "You calm the parent down quickly. Jordan walks away feeling sidelined and unsure what they did wrong.",
-          coach: "Rescuing the moment works once. Your team learns more when you solve it with them, not for them." },
-        { text: "Join Jordan, acknowledge the parent's frustration, offer a rider swap so the rest of the family can still ride, and debrief with Jordan afterward.",
-          d: { guests: 10, team: 10, ops: 5 },
-          result: "The parent relaxes, and the family rides in turns. Jordan sees how you handled it, and in your two-minute debrief, they ask how to say a firm no without sounding cold.",
-          coach: "Coaching in the moment builds your team's judgment, so the next guest gets a better answer without you." },
-        { text: "Back Jordan up. The height requirement is posted at the entrance, so there's nothing more to do.",
-          d: { guests: -15, team: 0, ops: -5 },
-          result: "The rule holds, but the family leaves angry and posts a one-star review. Jordan feels supported, but learns that saying no is the end of the conversation.",
-          coach: "The rule shouldn't bend, and it didn't. But how you deliver a no, and what you offer next, is where leadership shows up." }
-      ]
-    }
-  ];
-
-  const stage = document.getElementById("stage");
-  const notesToggle = document.getElementById("notes-toggle");
-  const fills = { guests: document.getElementById("m-guests"), team: document.getElementById("m-team"), ops: document.getElementById("m-ops") };
-
-  let state, idx, pending, choices;
-
-  const clamp = n => Math.max(5, Math.min(100, n));
-  const drawMeters = () => {
-    for (const k in fills) {
-      fills[k].style.width = state[k] + "%";
-      fills[k].parentElement.setAttribute("aria-label", state[k] + " out of 100");
-    }
-  };
-  const showNotes = () => notesToggle.checked;
-  const noteHTML = txt => '<p class="note sim-note"' + (showNotes() ? "" : " hidden") + '>Designer\'s note: ' + txt + "</p>";
-
-  function reset() {
-    state = { ...START };
-    idx = 0; pending = null; choices = [];
-    drawMeters();
-    renderIntro();
-  }
-
-  function renderIntro() {
-    stage.innerHTML =
-      '<div class="scene">' +
-        '<p class="scene-time">Saturday, 8:55 AM</p>' +
-        '<h3 class="scene-title">Gates open in five minutes</h3>' +
-        "<p>You're the operations manager on duty. Today's attendance forecast is the highest of the year. Your job is to keep guests happy, keep your team going, and keep the day running.</p>" +
-        "<p>Watch the three meters above. Most choices help one and cost another.</p>" +
-        '<button class="button" data-act="start">Start the day</button>' +
-        noteHTML("The meters make tradeoffs visible without turning the experience into a score to win.") +
-      "</div>";
-  }
-
-  function renderScene() {
-    const s = scenes[idx];
-    stage.innerHTML =
-      '<div class="scene">' +
-        '<p class="scene-time">' + s.time + ", decision " + (idx + 1) + " of " + scenes.length + "</p>" +
-        '<h3 class="scene-title">' + s.title + "</h3>" +
-        "<p>" + s.setup + "</p>" +
-        '<p class="scene-q">' + s.question + "</p>" +
-        '<div class="choices">' +
-          s.options.map((o, i) => '<button class="choice" data-act="choose" data-i="' + i + '">' + o.text + "</button>").join("") +
-        "</div>" +
-        noteHTML(s.note) +
-      "</div>";
-    stage.querySelector(".choice").focus({ preventScroll: true });
-  }
-
-  function choose(i) {
-    const o = scenes[idx].options[i];
-    pending = { i, before: { ...state } };
-    for (const k in o.d) state[k] = clamp(state[k] + o.d[k]);
-    drawMeters();
-    const delta = Object.entries(o.d).filter(([, v]) => v !== 0)
-      .map(([k, v]) => '<span class="delta ' + (v > 0 ? "up" : "down") + '">' + ({ guests: "Guests", team: "Team", ops: "Operations" })[k] + (v > 0 ? " up" : " down") + "</span>").join("");
-    stage.innerHTML =
-      '<div class="scene">' +
-        '<p class="scene-time">' + scenes[idx].time + ", what happened</p>" +
-        '<p class="picked">You chose: ' + o.text + "</p>" +
-        "<p>" + o.result + "</p>" +
-        '<div class="deltas">' + delta + "</div>" +
-        '<p class="coach"><strong>Coach:</strong> ' + o.coach + "</p>" +
-        '<div class="actions">' +
-          '<button class="button" data-act="next">' + (idx < scenes.length - 1 ? "Continue" : "See how your day went") + "</button>" +
-          '<button class="button ghost" data-act="rethink">Rethink this choice</button>' +
-        "</div>" +
-      "</div>";
-    stage.querySelector('[data-act="next"]').focus({ preventScroll: true });
-  }
-
-  function rethink() {
-    state = { ...pending.before };
-    pending = null;
-    drawMeters();
-    renderScene();
-  }
-
-  function next() {
-    choices.push(pending.i);
-    pending = null;
-    idx++;
-    idx < scenes.length ? renderScene() : renderReflect();
-  }
-
-  function renderReflect() {
-    stage.innerHTML =
-      '<div class="scene">' +
-        '<p class="scene-time">6:00 PM · The gates close</p>' +
-        '<h3 class="scene-title">Before you see the debrief</h3>' +
-        '<label class="reflect-label" for="reflect">Looking back at your three decisions, what did you prioritize, and what would you do differently?</label>' +
-        '<textarea id="reflect" rows="4" placeholder="A sentence or two is enough."></textarea>' +
-        '<p class="small">Your answer stays in this browser. It isn\'t saved or sent anywhere.</p>' +
-        '<button class="button" data-act="debrief">See the debrief</button>' +
-        noteHTML("Asking for reflection before showing the takeaway keeps learners from skipping straight to the answer, a pattern I see often in my research.") +
-      "</div>";
-  }
-
-  function renderDebrief() {
-    const total = state.guests + state.team + state.ops;
-    const strongest = Object.entries({ "guests": state.guests, "your team": state.team, "operations": state.ops }).sort((a, b) => b[1] - a[1])[0][0];
-    const best = [0, 1, 1];
-    const matched = choices.filter((c, i) => c === best[i]).length;
-    const verdict = total >= 200 ? "A strong day. You balanced guests, team, and operations well."
-      : total >= 165 ? "A solid day with some costs along the way."
-      : "A tough day. Some choices that felt right in the moment cost you later.";
-    stage.innerHTML =
-      '<div class="scene">' +
-        '<p class="scene-time">Debrief</p>' +
-        '<h3 class="scene-title">' + verdict + "</h3>" +
-        "<p>You protected <strong>" + strongest + "</strong> most today. " + matched + " of your 3 choices matched the approach most experienced leaders take, but every option had a real reason behind it.</p>" +
-        '<div class="takeaway">' +
-          "<h4>The pattern behind today</h4>" +
-          "<p><strong>Communicate early,</strong> even when you don't have every answer.</p>" +
-          "<p><strong>Protect your team's capacity</strong> with the system, not with one person's sacrifice.</p>" +
-          "<p><strong>Coach in the moment</strong> so your team handles the next one without you.</p>" +
-        "</div>" +
-        "<p>Think of one shift coming up this week. Which of these three will you try first?</p>" +
-        '<button class="button" data-act="replay">Replay with a different strategy</button>' +
-        noteHTML("The replay closes Kolb's cycle: learners try the principle they just named, right away.") +
-      "</div>";
-  }
-
-  stage.addEventListener("click", e => {
-    const b = e.target.closest("button");
-    if (!b) return;
-    const act = b.dataset.act;
-    if (act === "start") renderScene();
-    else if (act === "choose") choose(+b.dataset.i);
-    else if (act === "next") next();
-    else if (act === "rethink") rethink();
-    else if (act === "debrief") renderDebrief();
-    else if (act === "replay") { reset(); renderScene(); }
-  });
-
-  notesToggle.addEventListener("change", () => {
-    document.querySelectorAll(".sim-note").forEach(n => { n.hidden = !notesToggle.checked; });
-  });
-
-  reset();
-}
-</script>
+  <script>
+    // Grow the frame to fit the simulation, and open links (like the Pocket Coach) as full pages.
+    (function () {
+      var f = document.getElementById('sim-frame');
+      f.addEventListener('load', function () {
+        try {
+          var d = f.contentDocument, fit = function () { f.style.height = Math.max(560, d.documentElement.scrollHeight) + 'px'; };
+          fit();
+          if (window.ResizeObserver) new ResizeObserver(fit).observe(d.body);
+          d.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href]');
+            if (a && !a.target && a.getAttribute('href').charAt(0) !== '#') a.target = '_top';
+          }, true);
+        } catch (err) { /* keep the fixed height if the frame can't be read */ }
+      });
+    })();
+  </script>
 </body>
 </html>
