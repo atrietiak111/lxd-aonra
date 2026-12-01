@@ -21,6 +21,11 @@ body{background:#F3E6D3;color:#12262D;font-family:'Nunito Sans','Segoe UI',syste
 nav{display:flex;gap:.45rem;overflow-x:auto;padding:.75rem 0 .85rem;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:none;min-height:44px;padding:0 .9rem;border-radius:999px;border:2px solid rgba(243,230,211,.35);background:transparent;color:#F3E6D3;font:inherit;font-size:.95rem;font-weight:800;display:flex;align-items:center;gap:.45rem;cursor:pointer}
+@media (min-width:900px){
+.bar-in{max-width:52rem}
+nav{overflow:visible}
+nav button{flex:1;justify-content:center;padding:0 .65rem;white-space:nowrap}
+}
 nav button[aria-current="true"]{background:#F3E6D3;color:#081C24;border-color:#F3E6D3}
 nav .bar :focus-visible,.bar :focus-visible{outline-color:#FFC24B}
 .dot{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;flex:none}
