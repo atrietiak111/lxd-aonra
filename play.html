@@ -98,11 +98,11 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
     {
       time: "10:40 AM",
       title: "The headliner goes down",
-      setup: "Your most popular ride just stopped for an unplanned repair. Maintenance thinks it could be 90 minutes, maybe more. About 400 guests are in the queue, it's already 90 degrees, and the walkways around the ride are packed.",
+      setup: "Your headline coaster just stopped for an unplanned repair. Maintenance thinks it could be 90 minutes, maybe more. About 400 guests are in the queue, it's already 90 degrees, and the walkways around the ride are packed.",
       question: "What do you do first?",
-      note: "The first scene tests communication timing, and no option is free. Clearing the queue keeps guests' trust but pushes 400 people onto a crowded midway. Holding them in the shade protects park flow and wears down the queue crew. Waiting for certainty is the natural trap because it feels careful.",
+      note: "The first scene tests communication timing, and no option is free. Clearing the queue keeps guests' trust but pushes 400 people onto a crowded midway. Holding them in the shade protects park flow and wears down the queue crew. Waiting for certainty is the natural trap because it feels careful and keeps the midway moving in the short term, while guests' trust and team capacity suffer.",
       options: [
-        { text: "Close the queue now. Send team members down the line with water, return passes, and the honest news: 90 minutes, maybe more.",
+        { text: "Close the queue now. Send team members down the line with water, express passes, and the honest news: 90 minutes, maybe more.",
           d: { guests: 15, team: -5, ops: -10 },
           result: "Guests are disappointed but thank your team for being straight with them. Then 400 people reach the midway at once. Food lines double, and waits at the two nearest rides jump by 25 minutes.",
           coach: "Telling people early keeps their trust. It also moves the crowd somewhere else, so warn the areas next door before you clear the line." },
@@ -111,9 +111,9 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
           result: "The walkways stay clear and the rest of the park runs on time. In the queue, patience runs out by the third update, and your crew spends 90 minutes taking the frustration face to face.",
           coach: "Holding the line protects the park, and your queue crew pays for it. If you choose this, rotate them out and decide in advance when you'll give up and clear the line." },
         { text: "Hold the announcement for 20 minutes, until maintenance confirms what's wrong. You don't want to clear 400 people for a false alarm.",
-          d: { guests: -15, team: -10, ops: -5 },
-          result: "Twenty minutes of silence in the heat. Guests start guessing, a few post about it online, some jump the line, and your team has nothing to tell them.",
-          coach: "Waiting until you're sure feels careful. People handle bad news better than no news, and your team needs something to say." }
+          d: { guests: -15, team: -10, ops: 5 },
+          result: "For now, keeping 400 guests in the queue avoids a surge onto the midway, and nearby areas keep moving. But after twenty minutes of silence in the heat, guests start guessing, a few post about it online, some jump the line, and your team has nothing to tell them.",
+          coach: "Waiting until you're sure feels careful and buys the operation a little breathing room. But guests' trust and your team's capacity pay for it. People handle bad news better than no news, and your team needs something to say." }
       ]
     },
     {
@@ -142,15 +142,15 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
       title: "An upset guest",
       setup: "After 45 minutes in line, a parent learns at the ride entrance that their youngest child is an inch too short to ride. They're upset and getting loud. Jordan, a 19-year-old seasonal team member, is getting defensive and repeating the height policy.",
       question: "You walk over. What do you do?",
-      note: "This scene tests coaching in the moment. The safety rule never bends in any option. Taking over is the fastest way to clear the entrance, so it's the natural trap. Coaching Jordan serves the guest and the team member, and takes you off the radio during the busiest part of the afternoon.",
+      note: "This scene tests coaching in the moment. The safety rule never bends in any option. Taking over is the fastest way to clear the entrance, so it's the natural trap. Coaching Jordan builds the team member's capacity and helps the guest, but not as quickly as taking over. It also takes you off the radio during the busiest part of the afternoon.",
       options: [
         { text: "Take over. Send Jordan on a water break and give the family express passes for another ride to clear the entrance quickly.",
           d: { guests: 15, team: -15, ops: 5 },
           result: "The parent calms down within a minute and the line moves again. Jordan walks away feeling second-guessed, and no more ready for the next upset guest.",
           coach: "Taking over fixes this guest quickly. It also teaches your team to step back when a conversation gets hard." },
         { text: "Stand beside Jordan, acknowledge the parent's disappointment, offer a rider swap so the rest of the family can still ride, then take three minutes with Jordan afterward.",
-          d: { guests: 15, team: 15, ops: -5 },
-          result: "The parent relaxes, and the family rides in turns. Jordan asks how to say a firm no without sounding cold. You were off the radio for almost ten minutes at the busiest point of the afternoon.",
+          d: { guests: 10, team: 15, ops: -10 },
+          result: "It takes longer than stepping in yourself, but the parent relaxes, and the family rides in turns. Jordan asks how to say a firm no without sounding cold. You were off the radio for almost ten minutes at the busiest point of the afternoon.",
           coach: "Coaching in the moment takes time you don't feel you have. Jordan can now handle the next upset guest without you." },
         { text: "Back Jordan completely. Repeat the posted height rule firmly and offer nothing else.",
           d: { guests: -20, team: 5, ops: -10 },
