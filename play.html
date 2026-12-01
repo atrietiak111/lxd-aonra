@@ -61,6 +61,10 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
 .takeaway { border-left: 3px solid #FF7A59; padding-left: 1rem; margin: 1.25rem 0; }
 .takeaway h4 { margin: 0 0 .5rem; font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: 1.15rem; }
 .takeaway p { margin-bottom: .4rem; }
+.carry { background: rgba(243,230,211,.08); border-radius: 16px; padding: 1.1rem 1.2rem; margin: 1.25rem 0; }
+.carry h4 { margin: 0 0 .4rem; font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: 1.15rem; color: #FFC24B; }
+.carry-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.carry-actions .button { display: inline-flex; align-items: center; justify-content: center; text-align: center; }
 @media (max-width: 600px) { .meters { grid-template-columns: 1fr; gap: .6rem; } }
 
 
@@ -277,7 +281,14 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
           "<p><strong>Coach in the moment</strong> so your team handles the next one without you.</p>" +
         "</div>" +
         "<p>Think of one shift coming up this week. Which of these three will you try first?</p>" +
-        '<button class="button" data-act="replay">Replay with a different strategy</button>' +
+        '<div class="carry">' +
+          "<h4>Take it onto the floor</h4>" +
+          "<p>The Pocket Coach keeps these three habits on your phone for your next peak day, with the words to say and a five-minute check-in for you and your peer partner.</p>" +
+          '<div class="carry-actions">' +
+            '<a class="button" href="pocket-coach.html">Open the Pocket Coach</a>' +
+            '<button class="button ghost" data-act="replay">Replay with a different strategy</button>' +
+          "</div>" +
+        "</div>" +
         noteHTML("The replay closes Kolb's cycle: learners try the principle they just named, right away.") +
       "</div>";
   }
