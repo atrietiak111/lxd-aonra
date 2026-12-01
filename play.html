@@ -94,22 +94,22 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
     {
       time: "10:40 AM",
       title: "The headliner goes down",
-      setup: "Your most popular ride just stopped for an unplanned repair. Maintenance thinks it could be 90 minutes, maybe more. About 400 guests are in the queue, and it's already 90 degrees.",
+      setup: "Your most popular ride just stopped for an unplanned repair. Maintenance thinks it could be 90 minutes, maybe more. About 400 guests are in the queue, it's already 90 degrees, and the walkways around the ride are packed.",
       question: "What do you do first?",
-      note: "The first scene tests communication timing. Leaders under pressure often wait for certainty before saying anything. Option B is tempting because it feels optimistic.",
+      note: "The first scene tests communication timing, and no option is free. Clearing the queue keeps guests' trust but pushes 400 people onto a crowded midway. Holding them in the shade protects park flow and wears down the queue crew. Waiting for certainty is the natural trap because it feels careful.",
       options: [
-        { text: "Close the queue now. Send team members down the line with water, an honest update, and tips on nearby rides with short waits.",
-          d: { guests: 15, team: -5, ops: 10 },
-          result: "Guests are disappointed but grateful for the honesty and the water. Your team works hard for 20 minutes, then the line is clear and calm.",
-          coach: "Early, honest communication usually costs a little effort up front and saves a lot of frustration later." },
-        { text: "Keep the queue open and announce a short delay. With luck, it'll be fixed soon.",
+        { text: "Close the queue now. Send team members down the line with water, return passes, and the honest news: 90 minutes, maybe more.",
+          d: { guests: 15, team: -5, ops: -10 },
+          result: "Guests are disappointed but thank your team for being straight with them. Then 400 people reach the midway at once. Food lines double, and waits at the two nearest rides jump by 25 minutes.",
+          coach: "Telling people early keeps their trust. It also moves the crowd somewhere else, so warn the areas next door before you clear the line." },
+        { text: "Keep guests in the shaded part of the queue. Turn on the misters, send the entertainment team, and give an update every 15 minutes.",
+          d: { guests: -10, team: -15, ops: 10 },
+          result: "The walkways stay clear and the rest of the park runs on time. In the queue, patience runs out by the third update, and your crew spends 90 minutes taking the frustration face to face.",
+          coach: "Holding the line protects the park, and your queue crew pays for it. If you choose this, rotate them out and decide in advance when you'll give up and clear the line." },
+        { text: "Hold the announcement for 20 minutes, until maintenance confirms what's wrong. You don't want to clear 400 people for a false alarm.",
           d: { guests: -15, team: -10, ops: -5 },
-          result: "The repair runs long. After an hour, the queue is hot and angry, and your team absorbs the complaints.",
-          coach: "Hoping for the best feels kind in the moment, but it shifts the cost onto guests and your team." },
-        { text: "Wait for maintenance to give you a firm time before telling guests anything.",
-          d: { guests: -10, team: -5, ops: 0 },
-          result: "Twenty minutes of silence. Guests start guessing, a few post about it online, and your team has nothing to tell them.",
-          coach: "Waiting for certainty is understandable, but people handle bad news better than no news." }
+          result: "Twenty minutes of silence in the heat. Guests start guessing, a few post about it online, some jump the line, and your team has nothing to tell them.",
+          coach: "Waiting until you're sure feels careful. People handle bad news better than no news, and your team needs something to say." }
       ]
     },
     {
@@ -117,41 +117,41 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
       title: "Two call-outs",
       setup: "Two team members called out sick, and lunch is your busiest hour. Dana, one of your most experienced leads, offers to skip her break and cover.",
       question: "How do you fill the gap?",
-      note: "This scene tests protecting team capacity. Saying yes to Dana is the most tempting choice because she volunteered. The cost shows up later in the day.",
+      note: "This scene tests protecting team capacity. Saying yes to Dana gives the best lunch hour of the three options, which is why it's tempting. Keeping her break means another area has to slow down, and covering it yourself means nobody is watching the whole park.",
       options: [
-        { text: "Thank Dana and accept. She's experienced, and she offered.",
-          d: { guests: 5, team: -15, ops: 5 },
-          result: "Lunch runs smoothly. By 3 p.m., Dana is exhausted and short with guests, and two newer team members noticed that breaks are optional here.",
-          coach: "When leaders accept skipped breaks, they quietly set a norm. Protecting your best people is part of running the day." },
-        { text: "Keep Dana's break. Pull a cross-trained team member from a quieter area to cover.",
-          d: { guests: 5, team: 10, ops: 5 },
-          result: "It takes a few minutes to rearrange, but the gap is covered and Dana comes back from break sharp for the afternoon rush.",
-          coach: "Solving the problem with the system, not with one person's sacrifice, keeps the whole team going." },
-        { text: "Cover the position yourself so you can lead by example.",
-          d: { guests: 5, team: 5, ops: -15 },
-          result: "Your team appreciates it, but for an hour nobody is watching the whole operation. A small staffing issue in another area goes unnoticed until it isn't small.",
-          coach: "Jumping in feels like leadership, but on a peak day your team needs someone seeing the big picture." }
+        { text: "Thank Dana and accept. She knows the station best, and she offered.",
+          d: { guests: 10, team: -20, ops: 10 },
+          result: "Lunch is the smoothest hour of your day. At 3:30 Dana runs out of patience and snaps at a guest, and two newer team members have learned that breaks are optional when it gets busy.",
+          coach: "Saying yes to Dana buys a good lunch hour with her afternoon. It also tells the rest of the team what you expect from them." },
+        { text: "Keep Dana's break. Pull a cross-trained team member from the retail shops for 45 minutes.",
+          d: { guests: 5, team: 15, ops: -5 },
+          result: "The retail lines back up and the shops lose some sales over lunch. Dana comes back from her break sharp, and the whole team is still steady when the 3 p.m. rush arrives.",
+          coach: "Protecting your team's capacity means another part of the operation slows down for a while. You choose which part, so it isn't left to one person to absorb." },
+        { text: "Run a register yourself for the hour so everyone keeps their break.",
+          d: { guests: 5, team: 10, ops: -20 },
+          result: "Your team appreciates it. For an hour nobody is listening to the radio, and a crowd builds on the east promenade until dispatch has to call it in.",
+          coach: "Stepping in shows your team you'll work beside them. On a peak day it also leaves the park without anyone watching the whole picture." }
       ]
     },
     {
       time: "3:30 PM",
       title: "An upset guest",
-      setup: "After 45 minutes in line, a parent learns at the ride entrance that their child is too short to ride. They're upset and getting loud. Jordan, a new team member, is getting defensive and repeating the height policy.",
+      setup: "After 45 minutes in line, a parent learns at the ride entrance that their youngest child is an inch too short to ride. They're upset and getting loud. Jordan, a 19-year-old seasonal team member, is getting defensive and repeating the height policy.",
       question: "You walk over. What do you do?",
-      note: "This scene tests coaching in the moment. The safety rule never bends, so the skill is how the no is delivered and what comes next. Taking over calms the guest but leaves Jordan less confident. The strongest choice serves both people.",
+      note: "This scene tests coaching in the moment. The safety rule never bends in any option. Taking over is the fastest way to clear the entrance, so it's the natural trap. Coaching Jordan serves the guest and the team member, and takes you off the radio during the busiest part of the afternoon.",
       options: [
-        { text: "Step in and take over the conversation so Jordan can step back.",
-          d: { guests: 10, team: -10, ops: 0 },
-          result: "You calm the parent down quickly. Jordan walks away feeling sidelined and unsure what they did wrong.",
-          coach: "Rescuing the moment works once. Your team learns more when you solve it with them, not for them." },
-        { text: "Join Jordan, acknowledge the parent's frustration, offer a rider swap so the rest of the family can still ride, and debrief with Jordan afterward.",
-          d: { guests: 10, team: 10, ops: 5 },
-          result: "The parent relaxes, and the family rides in turns. Jordan sees how you handled it, and in your two-minute debrief, they ask how to say a firm no without sounding cold.",
-          coach: "Coaching in the moment builds your team's judgment, so the next guest gets a better answer without you." },
-        { text: "Back Jordan up. The height requirement is posted at the entrance, so there's nothing more to do.",
-          d: { guests: -15, team: 0, ops: -5 },
-          result: "The rule holds, but the family leaves angry and posts a one-star review. Jordan feels supported, but learns that saying no is the end of the conversation.",
-          coach: "The rule shouldn't bend, and it didn't. But how you deliver a no, and what you offer next, is where leadership shows up." }
+        { text: "Take over. Send Jordan on a water break and give the family express passes for another ride to clear the entrance quickly.",
+          d: { guests: 15, team: -15, ops: 5 },
+          result: "The parent calms down within a minute and the line moves again. Jordan walks away feeling second-guessed, and no more ready for the next upset guest.",
+          coach: "Taking over fixes this guest quickly. It also teaches your team to step back when a conversation gets hard." },
+        { text: "Stand beside Jordan, acknowledge the parent's disappointment, offer a rider swap so the rest of the family can still ride, then take three minutes with Jordan afterward.",
+          d: { guests: 15, team: 15, ops: -5 },
+          result: "The parent relaxes, and the family rides in turns. Jordan asks how to say a firm no without sounding cold. You were off the radio for almost ten minutes at the busiest point of the afternoon.",
+          coach: "Coaching in the moment takes time you don't feel you have. Jordan can now handle the next upset guest without you." },
+        { text: "Back Jordan completely. Repeat the posted height rule firmly and offer nothing else.",
+          d: { guests: -20, team: 5, ops: -10 },
+          result: "The rule holds. The argument gets louder, security is called, and the family posts about it that night. Jordan feels supported, and learns that keeping guests safe means standing firm and nothing more.",
+          coach: "The rule shouldn't bend, and it didn't. A firm no still needs a next step for the family, and that's the part Jordan didn't get to see." }
       ]
     }
   ];
@@ -185,9 +185,9 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
         '<p class="scene-time">Saturday, 8:55 AM</p>' +
         '<h3 class="scene-title">Gates open in five minutes</h3>' +
         "<p>You're the operations manager on duty. Today's attendance forecast is the highest of the year. Your job is to keep guests happy, keep your team going, and keep the day running.</p>" +
-        "<p>Watch the three meters above. Most choices help one and cost another.</p>" +
+        "<p>Watch the three meters above. Every choice helps something and costs something else.</p>" +
         '<button class="button" data-act="start">Start the day</button>' +
-        noteHTML("The meters make tradeoffs visible without turning the experience into a score to win.") +
+        noteHTML("The meters make tradeoffs visible without turning the experience into a score to win. No path ends with all three meters full.") +
       "</div>";
   }
 
@@ -258,17 +258,18 @@ footer{color:#B9CDD0;font-size:.85rem;margin-top:1.5rem}
 
   function renderDebrief() {
     const total = state.guests + state.team + state.ops;
-    const strongest = Object.entries({ "guests": state.guests, "your team": state.team, "operations": state.ops }).sort((a, b) => b[1] - a[1])[0][0];
+    const ranked = Object.entries({ "guests": state.guests, "your team": state.team, "operations": state.ops }).sort((a, b) => b[1] - a[1]);
+    const strongest = ranked[0][0], weakest = ranked[2][0];
     const best = [0, 1, 1];
     const matched = choices.filter((c, i) => c === best[i]).length;
-    const verdict = total >= 200 ? "A strong day. You balanced guests, team, and operations well."
+    const verdict = total >= 200 ? "A strong day, and it still cost you something."
       : total >= 165 ? "A solid day with some costs along the way."
       : "A tough day. Some choices that felt right in the moment cost you later.";
     stage.innerHTML =
       '<div class="scene">' +
         '<p class="scene-time">Debrief</p>' +
         '<h3 class="scene-title">' + verdict + "</h3>" +
-        "<p>You protected <strong>" + strongest + "</strong> most today. " + matched + " of your 3 choices matched the approach most experienced leaders take, but every option had a real reason behind it.</p>" +
+        "<p>You protected <strong>" + strongest + "</strong> most today, and <strong>" + weakest + "</strong> paid the most for it. " + matched + " of your 3 choices matched the approach most experienced leaders take, but every option had a real reason behind it, and none of them was free.</p>" +
         '<div class="takeaway">' +
           "<h4>The pattern behind today</h4>" +
           "<p><strong>Communicate early,</strong> even when you don't have every answer.</p>" +
