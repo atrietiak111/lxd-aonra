@@ -427,3 +427,26 @@ mark {
 .case-section.is-focus h2::before { content: "Process focus"; display: block; color: var(--pencil); font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .4rem; }
 @media (max-width: 800px) { .process { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 480px) { .process { grid-template-columns: 1fr; } }
+
+/* ---------- Home hero: Peak Day card ---------- */
+.pd-card { display: block; background: #081C24; color: #F3E6D3; border-radius: 20px; padding: 1.4rem 1.5rem; text-decoration: none;
+  font-family: "Nunito Sans", "Segoe UI", system-ui, sans-serif; box-shadow: 0 10px 30px rgba(8,28,36,.25); transition: transform .2s ease, box-shadow .2s ease; }
+.pd-card > span { display: block; }
+.pd-card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(8,28,36,.32); }
+.pd-card:focus-visible { outline: 3px solid var(--pencil); outline-offset: 4px; }
+.pd-meters { display: grid !important; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .6rem; margin-bottom: 1rem; }
+.pd-ml { display: block; font-size: .72rem; font-weight: 700; color: #B9CDD0; margin-bottom: .25rem; }
+.pd-mt { display: block; height: .45rem; border-radius: 9px; background: rgba(243,230,211,.14); overflow: hidden; }
+.pd-mf { display: block; height: 100%; width: 60%; }
+.pd-time { color: #FFC24B; font-weight: 800; font-size: .85rem; margin-bottom: .2rem; }
+.pd-title { font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: 1.55rem; line-height: 1.15; margin-bottom: .5rem; }
+.pd-text { font-size: .95rem; margin-bottom: .75rem; }
+.pd-q { font-weight: 800; font-size: .95rem; margin-bottom: .5rem; }
+.pd-ch { background: #0E4D5C; border-radius: 12px; padding: .6rem .85rem; margin-bottom: .45rem; font-size: .9rem; }
+.pd-go { display: inline-block !important; margin-top: .5rem; background: #FF7A59; color: #12262D; font-weight: 800; border-radius: 999px; padding: .6rem 1.1rem; font-size: .95rem; }
+.pd-card:hover .pd-go { background: #FFC24B; }
+.pd-cap { font-size: .78rem; color: #B9CDD0; margin-top: .7rem; }
+@media (prefers-reduced-motion: reduce) { .pd-card, .pd-card:hover { transition: none; transform: none; } }
+
+/* ---------- About headshot ---------- */
+.headshot { width: 100%; max-width: 22rem; height: auto; border-radius: 18px; justify-self: center; }
