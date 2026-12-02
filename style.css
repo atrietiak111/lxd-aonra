@@ -139,15 +139,24 @@ mark {
 /* Work list */
 .work-list { list-style: none; margin: 0; padding: 0; }
 .work-item {
+  position: relative;
   display: grid; gap: .5rem 2rem;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
-  padding: 1.75rem 0; border-bottom: 1px solid var(--rule);
+  padding: 1.5rem 1.75rem; margin-bottom: 1rem;
+  background: var(--card); border: 1px solid var(--rule); border-radius: 10px;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
 }
-.work-item:first-child { padding-top: 0; }
-.work-item h3 a { color: var(--ink); text-decoration: none; }
-.work-item h3 a:hover { color: var(--pencil); }
+.work-item h3 a { color: var(--pencil); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: transparent; }
+.work-item h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 10px; } /* whole card is clickable */
+.work-item:hover { border-color: var(--pencil); box-shadow: 0 6px 18px rgba(20,30,60,.08); transform: translateY(-2px); }
+.work-item:hover h3 a { text-decoration-color: currentColor; }
+.work-item:focus-within { border-color: var(--pencil); }
 .work-meta { color: var(--muted); font-size: .95rem; margin: 0; }
 .work-item p { margin: 0; }
+.work-item .read-more { margin-top: .75rem; font-weight: 700; color: var(--pencil); }
+.work-item:hover .read-more .arrow { transform: translateX(4px); }
+.read-more .arrow { display: inline-block; transition: transform .15s; }
+@media (prefers-reduced-motion: reduce) { .work-item, .read-more .arrow { transition: none; } .work-item:hover { transform: none; } }
 
 /* Process steps (a true sequence, so they're numbered) */
 .steps {
