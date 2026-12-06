@@ -618,3 +618,4 @@ mark {
 .rp figcaption { margin-top: .75rem; font-size: .8rem; color: var(--muted); max-width: none; }
 @media (prefers-reduced-motion: reduce) { .rp-msg.rp-in { animation: none; } .rp-typing i { animation: none; } }
 @media (max-width: 760px) { .rp-msg { max-width: 92%; } .rp-chat { height: 30rem; } }
+.case-hero .rp { max-width: 52rem; margin: 2.25rem 0 2.5rem; }
