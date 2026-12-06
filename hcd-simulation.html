@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&family=Newsreader:ital,opsz@1,6..72&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -62,39 +62,47 @@
         <div>
           <h2>The flow</h2>
           <p>Learners move through three phases, with the AI acting as facilitator and design partner. Each phase ends with a recap of what the learner produced, how AI sped it up, and what still needs human judgment or real-world validation.</p>
-          <div class="phases">
-            <div class="phase">
-              <h3>Explore</h3>
-              <p class="phase-q">Who has the problem?</p>
-              <ul>
-                <li>Set up the opportunity</li>
-                <li>Build customer and buyer personas</li>
-                <li>Interview simulated customers</li>
-                <li>Write and prioritize need statements</li>
-              </ul>
+          <figure class="flow" aria-labelledby="flow-cap">
+            <div class="flow-start"><span class="flow-label">Start</span><span class="flow-pill">Your own innovation idea</span>or<span class="flow-pill">An AI-generated scenario</span></div>
+            <span class="flow-down" aria-hidden="true"></span>
+            <div class="flow-phases">
+              <section class="flow-phase">
+                <div class="flow-head"><span class="flow-num">Phase 1 · Steps 1–4</span><h3>Explore</h3><p>Who has the problem?</p></div>
+                <ol class="flow-steps">
+                  <li data-step="1">Set up the opportunity</li>
+                  <li data-step="2">Build customer and buyer personas</li>
+                  <li data-step="3">Interview simulated customers</li>
+                  <li data-step="4">Write and prioritize need statements</li>
+                </ol>
+                <p class="flow-recap"><strong>Phase recap</strong>What you made, how AI sped it up, what still needs real research</p>
+              </section>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <section class="flow-phase">
+                <div class="flow-head"><span class="flow-num">Phase 2 · Steps 5–9</span><h3>Develop</h3><p>What could solve it?</p></div>
+                <ol class="flow-steps">
+                  <li data-step="5">Generate 35 opportunities</li>
+                  <li data-step="6">Combine into 5 options, then pick 1</li>
+                  <li data-step="7">Write a customer story and pitch</li>
+                  <li data-step="8">Draft a marketing plan</li>
+                  <li data-step="9">Build a three-year financial model</li>
+                </ol>
+                <p class="flow-recap"><strong>Phase recap</strong>What you made, how AI sped it up, what still needs real research</p>
+              </section>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <section class="flow-phase">
+                <div class="flow-head"><span class="flow-num">Phase 3 · Steps 10–12</span><h3>Validate</h3><p>Will it hold up?</p></div>
+                <ol class="flow-steps">
+                  <li data-step="10">Face a skeptical board</li>
+                  <li data-step="11">Revise the product proposal</li>
+                  <li data-step="12">Build a six-slide deck and draft a prototype website</li>
+                </ol>
+                <p class="flow-recap"><strong>Phase recap</strong>What you made, how AI sped it up, what still needs real research</p>
+              </section>
             </div>
-            <div class="phase">
-              <h3>Develop</h3>
-              <p class="phase-q">What could solve it?</p>
-              <ul>
-                <li>Generate 35 opportunities</li>
-                <li>Combine them into 5 solution options, then pick 1</li>
-                <li>Write a customer story and pitch</li>
-                <li>Draft a marketing plan</li>
-                <li>Build a three-year financial model</li>
-              </ul>
-            </div>
-            <div class="phase">
-              <h3>Validate</h3>
-              <p class="phase-q">Will it hold up?</p>
-              <ul>
-                <li>Face a skeptical board</li>
-                <li>Revise the product proposal</li>
-                <li>Build a six-slide deck</li>
-                <li>Draft a prototype website</li>
-              </ul>
-            </div>
-          </div>
+            <div class="flow-check"><span class="flow-loop" aria-hidden="true">↻</span><strong>At every step, a decision check:</strong><span class="flow-pill">Question it</span><span class="flow-pill">Revise it</span><span class="flow-pill">Reject it</span><span class="flow-pill">Redirect it</span></div>
+            <div class="flow-end"><span class="flow-label">Leave with</span><span class="flow-pill">Marketing plan</span><span class="flow-pill">Pressure-tested proposal</span><span class="flow-pill">Three-year financial model</span><span class="flow-pill">Deck content</span><span class="flow-pill">Prototype website</span></div>
+            <figcaption id="flow-cap">The simulation's 12 steps across three phases. The AI recommends, but the learner makes every call.</figcaption>
+          </figure>
         </div>
         <aside><p class="note">Learners can bring their own innovation idea or practice on an AI-generated scenario. Bringing their own means they leave with work they can use.</p></aside>
       </section>
