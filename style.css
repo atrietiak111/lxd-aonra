@@ -560,3 +560,24 @@ mark {
 }
 .wkmap .wkmap-goal, .wkmap .wkmap-rating, .wkmap figcaption { max-width: none; }
 .wkmap-final .wkmap-feed { visibility: hidden; }
+
+/* ---------- Pattern strip (Bringing connection online) ---------- */
+.pstrip { list-style: none; margin: 1.25rem 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; font-family: var(--sans); max-width: none; }
+.pstrip li {
+  position: relative; background: var(--card); border: 1px solid var(--rule); border-radius: 12px;
+  padding: .7rem .7rem .75rem; text-align: left;
+}
+.pstrip li:not(:last-child)::after {
+  content: "→"; position: absolute; right: -.5rem; top: 50%; transform: translate(50%, -50%);
+  z-index: 1; color: var(--pencil); font-weight: 700; font-size: 1.1rem; line-height: 1;
+}
+.pstrip .pstrip-n { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pencil); }
+.pstrip strong { display: block; margin-top: .15rem; font-size: 1rem; line-height: 1.2; color: var(--ink); }
+.pstrip span.pstrip-d { display: block; margin-top: .2rem; font-size: .78rem; line-height: 1.3; color: var(--muted); }
+.pstrip li:last-child { background: var(--pencil); border-color: var(--pencil); }
+.pstrip li:last-child .pstrip-n, .pstrip li:last-child .pstrip-d { color: var(--on-cobalt); }
+.pstrip li:last-child strong { color: #fff; }
+@media (max-width: 760px) {
+  .pstrip { grid-template-columns: 1fr; gap: .9rem; }
+  .pstrip li:not(:last-child)::after { content: "↓"; right: auto; left: 1.2rem; top: auto; bottom: -.95rem; transform: none; }
+}
