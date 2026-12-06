@@ -514,3 +514,49 @@ mark {
   .flow-phases { grid-template-columns: 1fr; }
   .flow-arrow { transform: rotate(90deg); justify-self: start; padding: .3rem 0 .3rem 1rem; }
 }
+
+/* ---------- Six-week program map (Bringing connection online) ---------- */
+.wkmap { margin: 2rem 0 0; font-family: var(--sans); }
+.wkmap-weeks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: .6rem; position: relative; }
+.wkmap-weeks::before {
+  content: ""; position: absolute; left: 8%; right: 8%; top: 2.55rem; height: 2px; background: var(--pencil); opacity: .35;
+}
+.wkmap-week { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.wkmap-label { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); height: 1.2rem; }
+.wkmap-dot {
+  position: relative; z-index: 1; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; margin: .35rem 0 .6rem;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--pencil); color: var(--pencil); font-weight: 700;
+}
+.wkmap-card {
+  flex: 1; width: 100%; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: .75rem .6rem;
+}
+.wkmap-card h3 { margin: 0 0 .3rem; font-size: .95rem; line-height: 1.2; color: var(--ink); }
+.wkmap-card p { margin: 0; font-size: .8rem; line-height: 1.35; color: var(--muted); }
+.wkmap-tag {
+  display: inline-block; margin-top: .5rem; padding: .2rem .5rem; border-radius: 999px; font-size: .68rem; font-weight: 700;
+  background: var(--marker); color: var(--ink);
+}
+.wkmap-feed { display: block; margin: .35rem 0 0; color: var(--pencil); font-size: 1rem; line-height: 1; }
+.wkmap-final .wkmap-dot { background: var(--pencil); color: #fff; }
+.wkmap-final .wkmap-card { background: var(--pencil); border-color: var(--pencil); }
+.wkmap-final .wkmap-card h3 { color: #fff; }
+.wkmap-final .wkmap-card p { color: var(--on-cobalt); }
+.wkmap-goal {
+  margin-top: .35rem; padding: .7rem 1rem; border-radius: 12px; border: 1.5px dashed var(--pencil);
+  text-align: center; font-size: .9rem; color: var(--ink);
+}
+.wkmap-goal strong { color: var(--pencil); }
+.wkmap-rating { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin-top: 1rem; font-size: .88rem; color: var(--muted); }
+.wkmap-rating .wkmap-num { font-weight: 700; font-size: 1.15rem; color: var(--ink); }
+.wkmap-rating .wkmap-up { color: var(--pencil); font-weight: 700; }
+.wkmap figcaption { margin-top: .75rem; font-size: .8rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .wkmap-weeks { grid-template-columns: 1fr; gap: .5rem; }
+  .wkmap-weeks::before { display: none; }
+  .wkmap-week { display: grid; grid-template-columns: 2.4rem 1fr; column-gap: .75rem; align-items: start; text-align: left; }
+  .wkmap-label { display: none; }
+  .wkmap-dot { margin: 0; }
+  .wkmap-feed { display: none; }
+}
+.wkmap .wkmap-goal, .wkmap .wkmap-rating, .wkmap figcaption { max-width: none; }
+.wkmap-final .wkmap-feed { visibility: hidden; }
