@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&family=Newsreader:ital,opsz@1,6..72&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,13 +36,13 @@
           <div><dt>Format</dt><dd>AI role-play with coaching feedback</dd></div>
           <div><dt>Audience</dt><dd>UI/UX bootcamp learners</dd></div>
           <div><dt>Client</dt><dd>A UI/UX design bootcamp</dd></div>
-          <div><dt>Built with</dt><dd>Chat Thing (AI agent platform), delivered in Canvas LMS</dd></div>
+          <div><dt>Built with</dt><dd>Chat Thing (original), delivered in Canvas LMS; revised and tested with OpenAI</dd></div>
         </dl>
         <ol class="process" aria-label="My process on this project">
           <li><h3>Listen first</h3><p>Started from the learning outcome: spot the conflicts a shared style guide creates, and propose ways to resolve them.</p></li>
           <li><h3>Choose the right approach</h3><p>A role-play, because conflict skills are learned by having the conversation.</p></li>
           <li><h3>Prototype</h3><p>Escalating scenes with two AI teammates and an AI coach, plus an optional observer scenario.</p></li>
-          <li class="is-focus"><h3>Test and refine</h3><p>Reviewed my own prompt through my research, found three gaps, and revised it.</p></li>
+          <li class="is-focus"><h3>Test and refine</h3><p>Reviewed my own prompt through my research, found three gaps, then revised and tested it.</p></li>
         </ol>
       </div>
     </section>
@@ -65,7 +65,7 @@
           <p>The scenes escalate on purpose. The first is a disagreement about <em>what</em> the guide should say. The second is about <em>how</em> the team changes it. An optional third scenario puts the learner in an observer's seat, analyzing a Slack thread, so they apply the same skills from a new angle.</p>
 
           <figure class="exchange" aria-label="Excerpt from the role-play">
-            <figcaption class="exchange-title">Excerpt from scene 1</figcaption>
+            <figcaption class="exchange-title">Excerpt from scene 1 (original version)</figcaption>
             <div class="turn ai">
               <div class="who">Developer (AI)</div>
               <p class="says">I'm all for a friendly tone, but this is too casual. I don't want to ship UI that sounds like a social media campaign.</p>
@@ -128,21 +128,22 @@
             <div class="rp-window">
               <div class="rp-bar"><strong>Style guide showdown</strong><span>Scene 1 · revised version</span></div>
               <div class="rp-chat" aria-live="polite">
-                <div class="rp-msg rp-coach" data-note="Every line names its speaker, and the teammates have names."><span class="rp-who">Coach</span><div class="rp-bubble">Hi, I'm your AI collaboration coach. You're joining a working session with Sam, your developer, and Priya, your product owner, to finalize the voice and tone for your app's microcopy.</div></div>
-                <div class="rp-msg rp-sam"><span class="rp-who">Sam · Developer</span><div class="rp-bubble">Friendly is fine, but this draft is far too casual. I don't want our interface sounding like an ad campaign.</div></div>
-                <div class="rp-msg rp-priya"><span class="rp-who">Priya · Product owner</span><div class="rp-bubble">Casual is the whole point! Our users are Gen Z. Let's add emoji and loosen up.</div></div>
-                <div class="rp-msg rp-coach"><span class="rp-who">Coach</span><div class="rp-bubble">As the team's designer, what would you say?</div></div>
-                <div class="rp-msg rp-you"><span class="rp-who">You</span><div class="rp-bubble">Let's keep it professional for now and revisit it later.</div></div>
-                <div class="rp-msg rp-coach" data-note="Feedback ends with a choice, and the AI waits for the learner's answer."><span class="rp-who">Coach</span><div class="rp-bubble">You kept things calm, which helps. But Sam and Priya may not feel heard, and the real tension, appealing to your audience vs. keeping the interface clear, isn't named yet. Would you like to revise what you said, or move on?<div class="rp-choice"><span class="rp-picked">Revise</span><span>Move on</span></div></div></div>
-                <div class="rp-msg rp-you" data-note="The learner improves the answer before the scene moves on."><span class="rp-who">You</span><div class="rp-bubble">You both have a point. Priya, playful copy helps us connect with users. Sam, error messages need to be crystal clear. What if success messages are playful and errors stay neutral? We could test both with users.</div></div>
-                <div class="rp-msg rp-sam" data-note="Teammates react in character: they warm up to a good proposal."><span class="rp-who">Sam · Developer</span><div class="rp-bubble">Neutral errors, I can live with that. And testing beats arguing.</div></div>
-                <div class="rp-msg rp-priya"><span class="rp-who">Priya · Product owner</span><div class="rp-bubble">Deal, as long as onboarding gets some personality.</div></div>
-                <div class="rp-msg rp-coach" data-note="Feedback quotes the learner's own words."><span class="rp-who">Coach</span><div class="rp-bubble">That's the move. 'You both have a point' showed empathy, and the test gave the team a next step. Ready for scene 2?</div></div>
+                <div class="rp-msg rp-coach" data-note="Every line names its speaker, and the teammates have names."><span class="rp-who">Coach</span><div class="rp-bubble">Great to meet you, Amy! Your team is finalizing a new section of the style guide: voice and tone for microcopy in your app's interface. I'll play Sam and Priya and step in as your coach between moments.</div></div>
+                <div class="rp-msg rp-sam"><span class="rp-who">Sam · Developer</span><div class="rp-bubble">I'm all for a friendly tone, but this draft is too casual. I don't want to ship an interface that sounds like a social media campaign. I vote we keep it neutral and professional.</div></div>
+                <div class="rp-msg rp-priya"><span class="rp-who">Priya · Product owner</span><div class="rp-bubble">Actually, casual is exactly what I want! We're targeting Gen Z, and they love informal, funny interfaces. Let's add emoji and drop the formal tone.</div></div>
+                <div class="rp-msg rp-coach"><span class="rp-who">Coach</span><div class="rp-bubble">As the designer, what would you say to help the team navigate this disagreement?</div></div>
+                <div class="rp-msg rp-you"><span class="rp-who">You</span><div class="rp-bubble">You both have valid concerns. Priya, a playful tone could help the product connect with its audience. Sam, the interface still needs to be clear and easy to understand. Could we use a more playful voice in onboarding and success messages, while keeping errors and warnings straightforward? We could test both approaches with a small group of users.</div></div>
+                <div class="rp-msg rp-coach" data-note="Feedback quotes the learner, then ends with a choice. The AI waits."><span class="rp-who">Coach</span><div class="rp-bubble">You recognized that 'you both have valid concerns' and connected the disagreement to both audience appeal and clarity. Your proposal gives the team a concrete direction. The next improvement would be to clarify how the team would make the final decision after testing. Would you like to revise what you said, or move on?<div class="rp-choice"><span class="rp-picked">Revise</span><span>Move on</span></div></div></div>
+                <div class="rp-msg rp-coach" data-note="Choosing to revise brings a focused follow-up question."><span class="rp-who">Coach</span><div class="rp-bubble">What would you add or change to explain how the team should evaluate the test?</div></div>
+                <div class="rp-msg rp-you"><span class="rp-who">You</span><div class="rp-bubble">We could test both versions with representative users, then compare comprehension, tone preference, and task success. We should agree on those criteria before testing and use the results to decide which guidelines belong in the style guide.</div></div>
+                <div class="rp-msg rp-coach" data-note="Feedback on the revision quotes the learner's new words."><span class="rp-who">Coach</span><div class="rp-bubble">Your revision adds a clear decision process, especially through 'compare comprehension, tone preference, and task success.' That makes the proposal more collaborative and measurable.</div></div>
+                <div class="rp-msg rp-sam" data-note="Teammates react to what the learner actually proposed."><span class="rp-who">Sam · Developer</span><div class="rp-bubble">I can support testing that way, as long as we include error recovery and not just onboarding. I want to make sure the playful language does not obscure what users need to do.</div></div>
+                <div class="rp-msg rp-priya"><span class="rp-who">Priya · Product owner</span><div class="rp-bubble">That works for me. I would also like us to test whether the more playful version feels distinctive enough for the audience we are targeting.</div></div>
                 <div class="rp-typing" aria-hidden="true"><i></i><i></i><i></i></div>
               </div>
               <div class="rp-foot"><p class="rp-note"><b>Revised</b><span class="rp-note-text">Watch the scene play out.</span></p><button class="rp-replay" type="button">Replay</button></div>
             </div>
-            <figcaption id="rp-cap">An illustrative recreation of the revised role-play, written for this portfolio. The learner's replies are examples.</figcaption>
+            <figcaption id="rp-cap">Excerpt from my test run of the revised prompt, condensed, with American spelling. The learner's replies are my test inputs.</figcaption>
           </figure>
           <script>
           (function () {
@@ -153,12 +154,12 @@
                 still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             function setNote(m) { if (m.dataset.note) note.textContent = m.dataset.note; }
             function reset() { clearTimeout(timer); typing.classList.remove('rp-show'); msgs.forEach(function (m) { m.classList.remove('rp-in'); }); chat.scrollTop = 0; }
-            function showAll() { msgs.forEach(function (m) { m.classList.add('rp-in'); setNote(m); }); note.textContent = 'Every change from the table above, in one scene.'; }
+            function showAll() { msgs.forEach(function (m) { m.classList.add('rp-in'); setNote(m); }); note.textContent = 'Tested in OpenAI with strong, weak, and mixed answers.'; }
             function play() {
               reset(); if (still) { showAll(); return; }
               var i = 0;
               (function next() {
-                if (i >= msgs.length) { timer = setTimeout(function () { note.textContent = 'Every change from the table above, in one scene.'; }, 2200); return; }
+                if (i >= msgs.length) { timer = setTimeout(function () { note.textContent = 'Tested in OpenAI with strong, weak, and mixed answers.'; }, 2200); return; }
                 var m = msgs[i], you = m.classList.contains('rp-you'), words = m.textContent.split(/\s+/).length;
                 if (!you) { chat.insertBefore(typing, m); typing.classList.add('rp-show'); chat.scrollTop = chat.scrollHeight; }
                 timer = setTimeout(function () {
@@ -174,6 +175,7 @@
             } else { play(); }
           })();
           </script>
+          <p>I tested the revised prompt in OpenAI with strong, weak, and mixed learner answers. The weak-answer runs caught three more gaps: the observer scenario skipped the revision question, a weak revision didn't get a second try, and one-line reflections were accepted without a follow-up. I fixed all three and tested again.</p>
         </div>
         <aside><p class="note">Most of these are one or two sentences in the prompt. Small design choices decide whether learners get the full cycle.</p></aside>
       </section>
