@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&family=Newsreader:ital,opsz@1,6..72&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +30,7 @@
     <section class="case-hero">
       <div class="wrap">
         <h1>Style guide showdown: an AI role-play, revised with research</h1>
-        <p class="lede">I designed an AI role-play where UI/UX learners practice resolving conflict over a shared style guide. Then I revised it using what my doctoral research is showing about how learners actually use AI activities.</p>
+        <p class="lede">I designed an AI role-play where UI/UX learners practice resolving conflict over a shared style guide, then revised it using what my doctoral research shows about how learners use AI activities. Here's the revised version, from my test run.</p>
         <dl class="facts">
           <div><dt>Role</dt><dd>Learning experience designer</dd></div>
           <div><dt>Format</dt><dd>AI role-play with coaching feedback</dd></div>
@@ -38,93 +38,7 @@
           <div><dt>Client</dt><dd>A UI/UX design bootcamp</dd></div>
           <div><dt>Built with</dt><dd>Chat Thing (original), delivered in Canvas LMS; revised and tested with OpenAI</dd></div>
         </dl>
-        <ol class="process" aria-label="My process on this project">
-          <li><h3>Listen first</h3><p>Started from the learning outcome: spot the conflicts a shared style guide creates, and propose ways to resolve them.</p></li>
-          <li><h3>Choose the right approach</h3><p>A role-play, because conflict skills are learned by having the conversation.</p></li>
-          <li><h3>Prototype</h3><p>Escalating scenes with two AI teammates and an AI coach, plus an optional observer scenario.</p></li>
-          <li class="is-focus"><h3>Test and refine</h3><p>Reviewed my own prompt through my research, found three gaps, then revised and tested it.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <div class="wrap case-body">
-
-      <section class="case-section">
-        <div>
-          <h2>The challenge</h2>
-          <p>Style guides are shared by designers, developers, product owners, and content teams, and each group wants something different from them. Navigating those disagreements is a real part of a designer's job, but it's hard to practice by reading about it or answering a quiz.</p>
-          <p>The learning outcome: <em>identify conflicts that may arise when teams contribute to a shared style guide, and propose collaborative strategies for resolving them.</em></p>
-        </div>
-        <aside><p class="note">Conflict skills are learned by having the conversation, so the activity had to be a conversation.</p></aside>
-      </section>
-
-      <section class="case-section">
-        <div>
-          <h2>The original design</h2>
-          <p>The learner plays the team's UI/UX designer in a working session about voice and tone for app microcopy. The AI plays two teammates and steps in as a coach between scenes.</p>
-          <p>The scenes escalate on purpose. The first is a disagreement about <em>what</em> the guide should say. The second is about <em>how</em> the team changes it. An optional third scenario puts the learner in an observer's seat, analyzing a Slack thread, so they apply the same skills from a new angle.</p>
-
-          <figure class="exchange" aria-label="Excerpt from the role-play">
-            <figcaption class="exchange-title">Excerpt from scene 1 (original version)</figcaption>
-            <div class="turn ai">
-              <div class="who">Developer (AI)</div>
-              <p class="says">I'm all for a friendly tone, but this is too casual. I don't want to ship UI that sounds like a social media campaign.</p>
-            </div>
-            <div class="turn ai">
-              <div class="who">Product owner (AI)</div>
-              <p class="says">Actually, casual is what I want! We're targeting Gen Z, and they love informal, funny interfaces.</p>
-            </div>
-            <div class="turn learner">
-              <div class="who">Coach (AI)</div>
-              <p class="says">As the designer, what would you say to help navigate this disagreement?</p>
-            </div>
-          </figure>
-        </div>
-        <aside><p class="note">Both teammates are partly right. The real conflict is reaching the audience vs. keeping the interface clear, and spotting that is the first skill.</p></aside>
-      </section>
-
-      <section class="case-section is-focus">
-        <div>
-          <h2>What my research made me see</h2>
-          <p>My dissertation looks at how AI learning activities are designed to move learners through Kolb's experiential learning cycle: do something, reflect on it, make sense of it, and try again. Looking at this prompt through that lens, I found three gaps:</p>
-          <ul class="plain-list">
-            <li><strong>Feedback arrived with the next question.</strong> In my pilot analysis, when the AI gives feedback and asks the next question in the same message, learners move on instead of improving their answer. The original only invited revision once, and loosely.</li>
-            <li><strong>The debrief reflected for the learner.</strong> The AI summarized what went well, so the learner never had to look back or connect the experience to their own work.</li>
-            <li><strong>Choices had no consequences.</strong> The teammates delivered fixed lines whatever the learner said, so a good answer and a poor one played out the same way.</li>
-          </ul>
-        </div>
-        <aside><p class="note">Reflection and trying again are often missed in the activities I'm studying. My own prompt was no exception.</p></aside>
-      </section>
-
-      <section class="case-section">
-        <div>
-          <h2>What I changed</h2>
-          <div class="compare">
-            <div class="compare-row compare-head">
-              <div>Before</div><div>After</div>
-            </div>
-            <div class="compare-row">
-              <div>Feedback, then straight to the next scene.</div>
-              <div>Feedback, then "Want to revise what you said, or move on?" The AI waits for an answer.</div>
-            </div>
-            <div class="compare-row">
-              <div>Debrief: the AI summarizes strengths and areas to improve.</div>
-              <div>The learner reflects first ("What moment felt hardest, and why?"), then connects it to their own experience. The AI summarizes last.</div>
-            </div>
-            <div class="compare-row">
-              <div>Teammates deliver scripted lines.</div>
-              <div>Teammates react in character: they warm up to a good proposal and push back when dismissed.</div>
-            </div>
-            <div class="compare-row">
-              <div>One AI voice plays coach and two teammates, unlabeled.</div>
-              <div>Every line names its speaker, and the teammates have names.</div>
-            </div>
-            <div class="compare-row">
-              <div>Feedback criteria with no examples.</div>
-              <div>Criteria include example strong answers, so feedback stays consistent, and the AI quotes the learner's own words.</div>
-            </div>
-          </div>
-          <figure class="rp" aria-labelledby="rp-cap">
+        <figure class="rp" aria-labelledby="rp-cap">
             <div class="rp-window">
               <div class="rp-bar"><strong>Style guide showdown</strong><span>Scene 1 · revised version</span></div>
               <div class="rp-chat" aria-live="polite">
@@ -175,19 +89,83 @@
             } else { play(); }
           })();
           </script>
-          <p style="margin-top: 1.75rem">I tested the revised prompt in OpenAI with strong, weak, and mixed learner answers. The weak-answer runs caught three more gaps: the observer scenario skipped the revision question, a weak revision didn't get a second try, and one-line reflections were accepted without a follow-up. I fixed all three and tested again.</p>
+        <ol class="process" aria-label="My process on this project">
+          <li><h3>Listen first</h3><p>Started from the learning outcome: spot the conflicts a shared style guide creates, and propose ways to resolve them.</p></li>
+          <li><h3>Choose the right approach</h3><p>A role-play, because conflict skills are learned by having the conversation.</p></li>
+          <li><h3>Prototype</h3><p>Escalating scenes with two AI teammates and an AI coach, plus an optional observer scenario.</p></li>
+          <li class="is-focus"><h3>Test and refine</h3><p>Reviewed my own prompt through my research, found three gaps, then revised and tested it.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="wrap case-body">
+
+      <section class="case-section">
+        <div>
+          <h2>The original design</h2>
+          <p>Designers, developers, product owners, and content teams all share the style guide, and each wants something different from it. Handling those disagreements is part of a designer's job, but it's hard to practice by reading about it. So the activity had to be a conversation: the learner plays the team's designer, and the AI plays two teammates plus a coach.</p>
+          <p>The scenes escalate, from a disagreement over what the guide says to one over who gets to change it. An optional observer scenario applies the same skills from a new angle.</p>
+          <figure class="exchange" aria-label="Excerpt from the role-play">
+            <figcaption class="exchange-title">Excerpt from scene 1 (original version)</figcaption>
+            <div class="turn ai">
+              <div class="who">Developer (AI)</div>
+              <p class="says">I'm all for a friendly tone, but this is too casual. I don't want to ship UI that sounds like a social media campaign.</p>
+            </div>
+            <div class="turn ai">
+              <div class="who">Product owner (AI)</div>
+              <p class="says">Actually, casual is what I want! We're targeting Gen Z, and they love informal, funny interfaces.</p>
+            </div>
+            <div class="turn learner">
+              <div class="who">Coach (AI)</div>
+              <p class="says">As the designer, what would you say to help navigate this disagreement?</p>
+            </div>
+          </figure>
+        </div>
+        <aside><p class="note">Both teammates are partly right. The real conflict is reaching the audience vs. keeping the interface clear, and spotting that is the first skill.</p></aside>
+      </section>
+
+      <section class="case-section">
+        <div>
+          <h2>What my research showed, and what I changed</h2>
+          <p>My dissertation looks at how AI activities move learners through Kolb's experiential learning cycle: do something, reflect, make sense of it, and try again. Reading my own prompt through that lens, I found three gaps and two smaller issues.</p>
+          <div class="compare">
+            <div class="compare-row compare-head">
+              <div>What I found</div><div>What I changed</div>
+            </div>
+            <div class="compare-row">
+              <div>Feedback came with the next question. In my pilot analysis, learners then moved on instead of improving their answer.</div>
+              <div>Feedback ends with "Want to revise, or move on?" and the AI waits.</div>
+            </div>
+            <div class="compare-row">
+              <div>The debrief reflected for the learner.</div>
+              <div>The learner reflects first and connects it to their own work. The AI summarizes last.</div>
+            </div>
+            <div class="compare-row">
+              <div>Teammates had fixed lines, so good and poor answers played out the same.</div>
+              <div>Teammates react in character: they warm up to a good proposal and push back when dismissed.</div>
+            </div>
+            <div class="compare-row">
+              <div>One AI voice played three roles, unlabeled.</div>
+              <div>Every line names its speaker.</div>
+            </div>
+            <div class="compare-row">
+              <div>Feedback criteria had no examples.</div>
+              <div>Criteria include strong and weak example answers, and feedback quotes the learner.</div>
+            </div>
+          </div>
         </div>
         <aside><p class="note">Most of these are one or two sentences in the prompt. Small design choices decide whether learners get the full cycle.</p></aside>
       </section>
 
       <section class="case-section">
         <div>
-          <h2>What I'd measure next</h2>
-          <p>If the revised version runs with learners, these are the signals I'd look at in the conversation transcripts:</p>
+          <h2>Testing the revision</h2>
+          <p>I tested the revised prompt in OpenAI with strong, weak, and mixed answers. The weak-answer runs caught three more gaps: the observer scenario skipped the revision question, a weak revision didn't get a second try, and one-line reflections went unchallenged. I fixed all three and tested again.</p>
+          <p>With real learners, I'd look at three signals in the transcripts:</p>
           <ul class="plain-list">
             <li><strong>Revision rate:</strong> how often learners improve an answer after feedback</li>
-            <li><strong>Reflection in the debrief:</strong> whether replies show real reflection or a one-line answer</li>
-            <li><strong>Drop-off:</strong> where learners leave the conversation, and whether the added steps cost engagement</li>
+            <li><strong>Reflection depth:</strong> real reflection vs. one-line answers in the debrief</li>
+            <li><strong>Drop-off:</strong> whether the added steps cost engagement</li>
           </ul>
         </div>
         <aside><p class="note">It's the same method I use in my research: read the prompt as designed, then read the transcripts to see what learners actually did.</p></aside>
