@@ -119,7 +119,7 @@ mark {
 .turn .who { font-size: .85rem; font-weight: 700; margin-bottom: .2rem; }
 .turn .says {
   margin: 0; padding: .75rem 1rem; border-radius: 10px;
-  background: #E8EDF4;
+  background: var(--tint);
 }
 .turn.learner .says { background: var(--paper); }
 .exchange .note { margin: 1.25rem 0 0; }
@@ -252,7 +252,7 @@ mark {
 .compare-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
 .compare-row > div { padding: .9rem 1.1rem; border-top: 1px solid var(--rule); font-size: .98rem; }
 .compare-row > div:first-child { color: var(--muted); border-right: 1px solid var(--rule); }
-.compare-head > div { border-top: 0; font-weight: 700; color: var(--ink) !important; background: #E8EDF4; }
+.compare-head > div { border-top: 0; font-weight: 700; color: var(--ink) !important; background: var(--tint); }
 .case-section .exchange { margin-top: 1.5rem; }
 @media (max-width: 600px) {
   .compare-row { grid-template-columns: 1fr; }
@@ -270,7 +270,7 @@ mark {
   border-radius: 14px; padding: 1rem 1.1rem; position: relative; }
 .arc li::before { content: "Week " counter(wk); display: block; color: var(--pencil);
   font-weight: 700; font-size: .9rem; margin-bottom: .35rem; }
-.arc li:last-child { background: #E8EDF4; border-color: var(--pencil); }
+.arc li:last-child { background: var(--tint); border-color: var(--pencil); }
 .arc h3 { font-size: 1.05rem; margin: 0 0 .3rem; }
 .arc p { font-size: .95rem; color: var(--muted); margin: 0; }
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; margin: .5rem 0 1.5rem; }
@@ -432,7 +432,7 @@ mark {
   border: 2px solid var(--muted); color: var(--muted); font-weight: 700; font-size: .9rem; margin-bottom: .5rem; }
 .process h3 { font-size: 1rem; margin: 0 0 .3rem; }
 .process p { font-size: .92rem; color: var(--muted); margin: 0; }
-.process li.is-focus { border: 2px solid var(--pencil); background: #EEF1FE; }
+.process li.is-focus { border: 2px solid var(--pencil); background: var(--tint); }
 .process li.is-focus::before { border-color: var(--pencil); background: var(--pencil); color: #fff; }
 .process li.is-focus h3::after { content: "  · The focus here"; color: var(--pencil); font-size: .85rem; }
 .case-section.is-focus h2::before { content: "Process focus"; display: block; color: var(--pencil); font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .4rem; }
@@ -596,7 +596,7 @@ mark {
 @keyframes rp-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .rp-who { display: block; margin: 0 0 .2rem .2rem; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .rp-bubble { padding: .6rem .8rem; border-radius: 14px; font-size: .9rem; line-height: 1.4; color: var(--ink); background: var(--card); border: 1px solid var(--rule); }
-.rp-coach .rp-bubble { background: #EEF1FF; border-color: #D3DAFF; }
+.rp-coach .rp-bubble { background: var(--tint); border-color: var(--soft); }
 .rp-coach .rp-who { color: var(--pencil); }
 .rp-sam .rp-who { color: #B4532A; }
 .rp-priya .rp-who { color: #0F7B6C; }
