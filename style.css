@@ -502,7 +502,7 @@ mark {
 .flow-steps li:not(:last-child)::after {
   content: ""; position: absolute; left: calc(.85rem - 1px); top: 1.7rem; bottom: 0; width: 2px; background: var(--rule);
 }
-.flow-recap { margin: 0 1rem 1rem; padding: .6rem .75rem; border-radius: 10px; background: #FFF6C2; font-size: .8rem; line-height: 1.4; color: var(--ink); }
+.flow-recap { margin: 0 1rem 1rem; padding: .6rem .75rem; border-radius: 10px; background: #FFEFCA; /* light marigold tint */ font-size: .8rem; line-height: 1.4; color: var(--ink); }
 .flow-recap strong { display: block; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .flow-check {
   margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem;
