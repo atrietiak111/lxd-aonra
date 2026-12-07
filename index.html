@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&family=Newsreader:ital,opsz@1,6..72&family=Fraunces:wght@800&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,26 +31,42 @@
     <!-- HERO -->
     <section class="hero">
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-copy">
+          <p class="kicker">Learning experience designer · Orlando or remote</p>
           <h1>You bring the expertise. I bring it <mark>to life.</mark></h1>
-          <p class="lede">I’m a learning experience designer who turns experts’ vision into learning that meets people where they are. I listen first, then pick what fits the outcome: simulations, AI-powered practice, multi-week programs, or job aids, all grounded in learning science and my research on AI in education.</p>
-          <a class="button" href="#work">See selected work</a>
+          <p class="lede">I turn experts’ vision into learning that meets people where they are. I listen first, then pick what fits the outcome: simulations, AI-powered practice, multi-week programs, or job aids, all grounded in learning science and my research on AI in education.</p>
+          <div class="hero-actions">
+            <a class="button" href="#work">See selected work</a>
+            <a class="button ghost" href="peak-day.html">Play a 5-minute simulation</a>
+          </div>
         </div>
 
-        <!-- Hero card: the opening screen of Peak Day, word for word. The whole card links to the simulation. -->
-        <a class="pd-card" href="peak-day.html" aria-label="Play Peak Day, a five-minute leadership simulation">
-          <span class="pd-meters" aria-hidden="true">
-            <span><span class="pd-ml">Guest experience</span><span class="pd-mt"><span class="pd-mf" style="background:#FF7A59"></span></span></span>
-            <span><span class="pd-ml">Team energy</span><span class="pd-mt"><span class="pd-mf" style="background:#5FD3D9"></span></span></span>
-            <span><span class="pd-ml">Smooth operations</span><span class="pd-mt"><span class="pd-mf" style="background:#FFC24B"></span></span></span>
-          </span>
-          <span class="pd-time">Saturday, 8:55 AM</span>
-          <span class="pd-title">Gates open in five minutes</span>
-          <span class="pd-text">You’re the operations manager on duty. Today’s attendance forecast is the highest of the year. Your job is to keep guests happy, keep your team going, and keep the day running.</span>
-          <span class="pd-text">Watch the three meters above. Every choice helps something and costs something else.</span>
-          <span class="pd-go">Start the day</span>
-          <span class="pd-cap">Peak Day, a five-minute simulation from Gates Open, a sample frontline leadership program for a theme park and resort</span>
-        </a>
+        <!-- Collage: four formats, each links to the work it comes from -->
+        <div class="collage" aria-label="A sample of formats I design">
+          <a class="c-item c-slide" href="gates-open.html#lab">
+            <img src="slide-cover.jpg" alt="Cover slide of a 90-minute leadership lab deck" width="1600" height="899">
+            <span class="c-tag">Lab deck</span>
+          </a>
+          <a class="c-item c-sim" href="hcd-simulation.html">
+            <span class="sim-top"><b>Step 6 of 12</b><span class="phase">Develop</span></span>
+            <span class="prog" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done gap"></i><i class="now"></i><i class=""></i><i class=""></i><i class=""></i><i class=" gap"></i><i class=""></i><i class=""></i></span>
+            <span class="sim-q">Which option moves forward?</span>
+            <span class="opts" aria-hidden="true"><span>A</span><span>B</span><span class="sel">C</span><span>D</span><span>E</span></span>
+            <span class="decide"><em>Question it</em><em class="on">Revise it</em><em>Reject it</em><em>Redirect it</em></span>
+            <span class="c-tag">AI simulation</span>
+          </a>
+          <a class="c-item c-chat" href="ai-roleplay.html">
+            <span class="win-bar"><span class="wd" aria-hidden="true"><i></i><i></i><i></i></span>Style guide showdown · Scene 1</span>
+            <span class="msg m1"><span class="av">S</span><span class="txt"><b>Sam · Developer</b>Too casual. Keep it neutral.</span></span>
+            <span class="msg m2"><span class="av av2">P</span><span class="txt"><b>Priya · Product owner</b>Casual is exactly what Gen Z wants!</span></span>
+            <span class="coach m4"><b>Coach</b>As the designer, how would you help them agree?<span class="acts"><em>Revise</em><em>Move on</em></span></span>
+            <span class="c-tag">AI role-play</span>
+          </a>
+          <a class="c-item c-phone" href="pocket-coach-notes.html">
+            <img src="coach-pick.jpg" alt="Phone screen of a just-in-time job aid asking the user to pick one habit for today" width="740" height="1500">
+            <span class="c-tag">Job aid</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -64,7 +80,7 @@
 
         <!-- 1. Sample program -->
         <div class="work-group" id="sample-program">
-          <span class="eyebrow">1 · A sample program: frontline leadership development for new operations managers</span>
+          <span class="eyebrow">1 · A sample program: frontline leadership development for new team leads</span>
           <div class="feature">
             <div>
               <h3><a href="gates-open.html">Gates Open: frontline leadership for the busiest day of the year</a></h3>
@@ -77,7 +93,20 @@
               </ul>
               <a class="button" href="gates-open.html">Explore the program</a>
             </div>
-            <a href="gates-open.html" aria-hidden="true" tabindex="-1"><img class="shot" src="infographicnight.jpg" alt="" width="1584" height="1224"></a>
+            <!-- Peak Day opening screen, word for word. The whole card links to the simulation. -->
+        <a class="pd-card" href="peak-day.html" aria-label="Play Peak Day, a five-minute leadership simulation">
+          <span class="pd-meters" aria-hidden="true">
+            <span><span class="pd-ml">Guest experience</span><span class="pd-mt"><span class="pd-mf" style="background:#FF7A59"></span></span></span>
+            <span><span class="pd-ml">Team energy</span><span class="pd-mt"><span class="pd-mf" style="background:#5FD3D9"></span></span></span>
+            <span><span class="pd-ml">Smooth operations</span><span class="pd-mt"><span class="pd-mf" style="background:#FFC24B"></span></span></span>
+          </span>
+          <span class="pd-time">Saturday, 8:55 AM</span>
+          <span class="pd-title">Gates open in five minutes</span>
+          <span class="pd-text">You’re the team lead on duty. Today’s attendance forecast is the highest of the year. Your job is to keep guests happy, keep your team going, and keep the day running.</span>
+          <span class="pd-text">Watch the three meters above. Every choice helps something and costs something else.</span>
+          <span class="pd-go">Start the day</span>
+          <span class="pd-cap">Peak Day, a five-minute simulation from Gates Open, a sample frontline leadership program for a theme park and resort</span>
+        </a>
           </div>
         </div>
 
@@ -85,56 +114,71 @@
         <div class="work-group" id="case-studies">
           <span class="eyebrow">2 · How I design: three case studies</span>
           <p class="lede">Every project runs through the same four steps. Each case study walks through all four, then digs deeper into one.</p>
-          <ol class="steps compact">
-            <li>
-              <h3>Listen first</h3>
-              <p>Let experts talk while I gather what learners need to do differently, not just the content to cover.</p>
-            </li>
-            <li>
-              <h3>Choose the right approach</h3>
-              <p>Match the format to the outcome and the people: a simulation, a role-play, a course, a job aid, or a mix.</p>
-            </li>
-            <li>
-              <h3>Prototype</h3>
-              <p>Map the course flow and storyboards together, then build the key activity early so everyone can react to something real.</p>
-            </li>
-            <li>
-              <h3>Test and refine</h3>
-              <p>Try activities with real learners, read the data, and adjust before and after launch.</p>
-            </li>
+          <ol class="how-steps">
+            <li><span class="num">1</span><h3>Listen first</h3><p>Let experts talk while I gather what learners need to do differently, not just the content to cover.</p></li>
+            <li><span class="num">2</span><h3>Choose the right approach</h3><p>Match the format to the outcome and the people: a simulation, a role-play, a course, a job aid, or a mix.</p></li>
+            <li><span class="num">3</span><h3>Prototype</h3><p>Map the course flow and storyboards together, then build the key activity early so everyone can react to something real.</p></li>
+            <li><span class="num">4</span><h3>Test and refine</h3><p>Try activities with real learners, read the data, and adjust before and after launch.</p></li>
           </ol>
-          <ul class="work-list">
-            <li class="work-item">
-              <div>
+          <ul class="case-grid">
+            <li class="case-card">
+              <div class="thumb t-arc" aria-hidden="true">
+                <svg viewBox="0 0 320 180"><path d="M30 120 Q160 30 290 120" fill="none" stroke="#C9C3FF" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+                  <g font-family="Familjen Grotesk, sans-serif" font-size="11" font-weight="700" fill="#1A1733" text-anchor="middle">
+                  <circle cx="30" cy="120" r="11" fill="#fff" stroke="#4A35D4" stroke-width="3"/><text x="30" y="124">1</text>
+                  <circle cx="82" cy="85" r="11" fill="#fff" stroke="#4A35D4" stroke-width="3"/><text x="82" y="89">2</text>
+                  <circle cx="134" cy="68" r="11" fill="#fff" stroke="#4A35D4" stroke-width="3"/><text x="134" y="72">3</text>
+                  <circle cx="186" cy="68" r="11" fill="#fff" stroke="#4A35D4" stroke-width="3"/><text x="186" y="72">4</text>
+                  <circle cx="238" cy="85" r="11" fill="#fff" stroke="#4A35D4" stroke-width="3"/><text x="238" y="89">5</text>
+                  <circle cx="290" cy="120" r="14" fill="#D8F55E" stroke="#1A1733" stroke-width="3"/><text x="290" y="124">6</text></g>
+                  <text x="30" y="152" font-family="Familjen Grotesk, sans-serif" font-size="11" fill="#56536B">Week 1</text>
+                  <text x="290" y="157" font-family="Familjen Grotesk, sans-serif" font-size="11" fill="#56536B" text-anchor="middle">Week 6</text>
+                  <text x="160" y="125" font-family="Familjen Grotesk, sans-serif" font-size="22" font-weight="700" fill="#1A1733" text-anchor="middle">4.50 → 4.78</text>
+                  <text x="160" y="143" font-family="Familjen Grotesk, sans-serif" font-size="11" fill="#56536B" text-anchor="middle">weekly rating out of 5</text></svg>
+              </div>
+              <div class="case-body">
+                <p class="work-meta">Six-week program · top-ranked US medical school</p>
                 <h3><a href="program-design.html">Bringing connection online</a></h3>
-                <p class="work-meta">Six-week program, top-ranked US medical school</p>
-                <span class="focus-tag">Focus: listen first, choose the approach</span>
-              </div>
-              <div>
                 <p>Turning an in-person course on the science of happiness into an online program that builds real connection, rated 4.78 out of 5 by its final week.</p>
-                <p class="read-more" aria-hidden="true">Read the case study <span class="arrow">→</span></p>
+                <p class="focus-line"><span class="step-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span>Focus: listen first, choose the approach</p>
               </div>
             </li>
-            <li class="work-item">
-              <div>
+            <li class="case-card">
+              <div class="thumb t-flow" aria-hidden="true">
+                <svg viewBox="0 0 320 180" font-family="Familjen Grotesk, sans-serif">
+                  <g font-size="11" font-weight="700" fill="#1A1733">
+                    <rect x="16" y="22" width="88" height="118" rx="10" fill="#fff" stroke="#E0DBD0"/><text x="28" y="42">Explore</text>
+                    <rect x="116" y="22" width="88" height="118" rx="10" fill="#fff" stroke="#E0DBD0"/><text x="128" y="42">Develop</text>
+                    <rect x="216" y="22" width="88" height="118" rx="10" fill="#fff" stroke="#E0DBD0"/><text x="228" y="42">Validate</text></g>
+                  <g fill="#C9C3FF"><rect x="28" y="54" width="64" height="12" rx="6"/><rect x="28" y="72" width="64" height="12" rx="6"/><rect x="28" y="90" width="64" height="12" rx="6"/><rect x="28" y="108" width="64" height="12" rx="6"/>
+                    <rect x="128" y="52" width="64" height="10" rx="5"/><rect x="128" y="67" width="64" height="10" rx="5"/><rect x="128" y="82" width="64" height="10" rx="5"/><rect x="128" y="97" width="64" height="10" rx="5"/><rect x="128" y="112" width="64" height="10" rx="5"/>
+                    <rect x="228" y="54" width="64" height="12" rx="6"/><rect x="228" y="72" width="64" height="12" rx="6"/><rect x="228" y="90" width="64" height="12" rx="6"/></g>
+                  <rect x="128" y="67" width="64" height="10" rx="5" fill="#4A35D4"/>
+                  <path d="M104 81 h12 M204 81 h12" stroke="#4A35D4" stroke-width="2.5" marker-end="url(#ah)"/>
+                  <defs><marker id="ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6z" fill="#4A35D4"/></marker></defs>
+                  <rect x="60" y="150" width="200" height="22" rx="11" fill="#D8F55E"/>
+                  <text x="160" y="165" font-size="11" font-weight="700" fill="#1A1733" text-anchor="middle">Question · revise · reject · redirect</text></svg>
+              </div>
+              <div class="case-body">
+                <p class="work-meta">AI-facilitated simulation · innovation leaders</p>
                 <h3><a href="hcd-simulation.html">AI as a design partner</a></h3>
-                <p class="work-meta">AI-facilitated simulation, innovation leaders</p>
-                <span class="focus-tag">Focus: prototype</span>
-              </div>
-              <div>
                 <p>Executives see how AI can compress human-centered design into a single sitting. It took five rounds of testing to make the AI behave the way the faculty member envisioned.</p>
-                <p class="read-more" aria-hidden="true">Read the case study <span class="arrow">→</span></p>
+                <p class="focus-line"><span class="step-dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span>Focus: prototype</p>
               </div>
             </li>
-            <li class="work-item">
-              <div>
-                <h3><a href="ai-roleplay.html">Style guide showdown: an AI role-play</a></h3>
-                <p class="work-meta">AI role-play, UI/UX bootcamp</p>
-                <span class="focus-tag">Focus: test and refine</span>
+            <li class="case-card">
+              <div class="thumb t-chat" aria-hidden="true">
+                <span class="mini them">Sam · keep it neutral</span>
+                <span class="mini them alt">Priya · make it casual</span>
+                <span class="mini coach">Coach · how will the team decide?</span>
+                <span class="mini you">You · agree on criteria, then test</span>
+                <span class="revised">Revised with research</span>
               </div>
-              <div>
+              <div class="case-body">
+                <p class="work-meta">AI role-play · UI/UX bootcamp</p>
+                <h3><a href="ai-roleplay.html">Style guide showdown: an AI role-play</a></h3>
                 <p>UI/UX learners practice resolving team conflict over a shared style guide. I later revised the design using findings from my own research.</p>
-                <p class="read-more" aria-hidden="true">Read the case study <span class="arrow">→</span></p>
+                <p class="focus-line"><span class="step-dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span>Focus: test and refine</p>
               </div>
             </li>
           </ul>
@@ -188,5 +232,6 @@
       <span>Based in Orlando, Florida · Open to remote</span>
     </div>
   </footer>
+
 </body>
 </html>
